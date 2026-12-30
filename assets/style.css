@@ -183,7 +183,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Sections ---------- */
 
-section { padding: 72px 0; }
+section { padding: 72px 0; scroll-margin-top: 60px; }
 
 section h2 {
   font-size: clamp(26px, 3.4vw, 36px);
